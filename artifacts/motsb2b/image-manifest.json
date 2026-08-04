@@ -1,0 +1,281 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "sweeping overhead view of a precision manufacturing facility floor at night — rows of CNC machines, soft amber worklights, two engineers in hard hats reviewing a digital tablet, dramatic depth of field, dark industrial atmosphere, cinematic 35mm lens, no text, no logos, no watermarks",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-poster.png"
+  },
+  {
+    "id": "service-lead-generation",
+    "prompt": "corporate meeting room, two Indian business professionals reviewing a printed pipeline report on a mahogany table, architectural office building through floor-to-ceiling windows, warm professional lighting, documentary photography style, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-lead-generation.png"
+  },
+  {
+    "id": "service-appointment-setting",
+    "prompt": "close-up of a business professional in a tailored suit on a phone call, city skyline blurred through office glass behind them, shallow depth of field, cool morning light, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-appointment-setting.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "abstract top-down view of a network of illuminated nodes on a dark circuit-board surface, selective focus on three large central nodes representing key accounts, midnight blue and cool white palette, macro photography aesthetic, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "open-plan business development office at dusk, team of six professionals at workstations with dual monitors showing dashboards, warm overhead lighting, wide establishing shot, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "service-market-research",
+    "prompt": "Indian engineer studying a large printed industry map pinned to a whiteboard, industrial plant diagrams visible, warm interior light, documentary style photography, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-market-research.png"
+  },
+  {
+    "id": "service-digital-visibility",
+    "prompt": "laptop screen showing a professional website on a clean desk with a steel ruler and engineering notebook beside it, shallow depth of field, soft office ambient light, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-digital-visibility.png"
+  },
+  {
+    "id": "industry-manufacturing",
+    "prompt": "Indian factory floor — rows of injection moulding machines, workers in safety gear, soft blue industrial lighting from above, wide angle, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-manufacturing.png"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "mechanical engineering components — gears, shafts, precision-machined parts laid out on a steel workbench, macro photography, cool studio lighting, graphite tones, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-engineering.png"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "robotic arm on an automotive assembly line, sparks flying, dramatic backlighting, cinematic motion blur, dark industrial atmosphere, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-automation.png"
+  },
+  {
+    "id": "industry-pumps-valves",
+    "prompt": "heavy-duty industrial pump assembly in a processing plant, chrome pipes and pressure gauges, industrial workers in PPE, documentary photography, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-pumps-valves.png"
+  },
+  {
+    "id": "industry-energy-renewables",
+    "prompt": "wide angle aerial shot of a solar farm adjacent to a wind turbine array at golden hour, dramatic sky, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-energy-renewables.png"
+  },
+  {
+    "id": "industry-epc",
+    "prompt": "large-scale infrastructure construction site, cranes and scaffolding against a sunrise sky, engineering workers in safety helmets reviewing blueprints, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-epc.png"
+  },
+  {
+    "id": "industry-b2b-tech",
+    "prompt": "Indian software engineers in a modern glass-fronted tech office, collaborative whiteboard session, warm open-space lighting, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-b2b-tech.png"
+  },
+  {
+    "id": "industry-professional-services",
+    "prompt": "clean modern boardroom, Indian professionals at a glass conference table mid-presentation, city view, professional lighting, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "industries",
+    "path": "public/images/industry-professional-services.png"
+  },
+  {
+    "id": "case-study-epc",
+    "prompt": "EPC project site — foundation work underway, surveyors with instruments, aerial drone perspective, dawn light, cinematic wide format, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "work",
+    "path": "public/images/case-study-epc.png"
+  },
+  {
+    "id": "case-study-precision-mfg",
+    "prompt": "precision CNC turning centre in operation, close-up of aluminium component being machined, coolant spray, dramatic side lighting, macro industrial photography, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "work",
+    "path": "public/images/case-study-precision-mfg.png"
+  },
+  {
+    "id": "case-study-automation",
+    "prompt": "automation engineer programming a collaborative robot arm, close-up of control panel touchscreen, focused expression, modern facility, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "work",
+    "path": "public/images/case-study-automation.png"
+  },
+  {
+    "id": "insight-b2b-lead-gen",
+    "prompt": "top-down flat lay of a B2B sales planning session — printed pipeline funnel diagram, sticky notes, laptop, and a coffee cup on a wooden conference table, warm studio lighting, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insights",
+    "path": "public/images/insight-b2b-lead-gen.png"
+  },
+  {
+    "id": "insight-abm-industrial",
+    "prompt": "abstract visualisation of targeted account selection — magnifying glass over a grid of company icons, selective focus pulling attention to three highlighted accounts, dark blue background, crisp studio lighting, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insights",
+    "path": "public/images/insight-abm-industrial.png"
+  },
+  {
+    "id": "insight-sales-outsourcing",
+    "prompt": "two Indian business professionals in a professional handshake across a conference table, city through glass behind them, natural daylight, candid documentary style, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insights",
+    "path": "public/images/insight-sales-outsourcing.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "professional dark-toned composite — Indian industrial cityscape skyline with a subtle overlaid network of illuminated data points, deep navy gradient, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 630,
+    "section": "seo",
+    "path": "public/images/og-image.png"
+  },
+  {
+    "id": "about-hero",
+    "prompt": "Indian business development team of five standing in a modern glass office, confident posture, wide shot, natural daylight through large windows, documentary photography, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/about-hero.png"
+  },
+  {
+    "id": "work-hero",
+    "prompt": "aerial view of an industrial port — cranes, containers, transport trucks, and warehouse buildings from 200m altitude, morning golden light, no text no logos no watermarks",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/work-hero.png"
+  },
+  {
+    "id": "service-sdr-outsourcing",
+    "prompt": "young Indian sales development representative at a standing desk with two monitors, headset on, CRM dashboard visible on screen, modern open-plan B2B office, warm directional lighting, shallow depth of field, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-sdr-outsourcing.png"
+  },
+  {
+    "id": "service-demand-generation",
+    "prompt": "wide-angle view of a large industrial trade conference hall, rows of professional exhibitor stands, B2B buyers examining product displays, overhead expo lighting, busy commercial atmosphere, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-demand-generation.png"
+  },
+  {
+    "id": "service-inside-sales",
+    "prompt": "inside sales team of four Indian professionals in a bright glass-walled office, each at individual workstations, animated discussion visible across desks, afternoon light, contemporary corporate interior, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-inside-sales.png"
+  },
+  {
+    "id": "service-lead-qualification",
+    "prompt": "Indian business analyst reviewing a printed qualification scorecard at a conference table, red and green highlighter marks visible on the paper, natural window light, focused and precise composition, documentary photography style, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-lead-qualification.png"
+  },
+  {
+    "id": "service-cold-calling",
+    "prompt": "close-up of a professional hand writing a call script on a lined notepad beside a desk phone and laptop, warm desk lamp light from the left, clean minimal desk surface, sharp focus on the pen and paper, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-cold-calling.png"
+  },
+  {
+    "id": "service-linkedin-outreach",
+    "prompt": "Indian professional in business casual attire photographed from behind, looking at a large monitor showing a professional network interface with connection cards and profile silhouettes, soft cool office ambient light, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-linkedin-outreach.png"
+  },
+  {
+    "id": "service-email-outreach",
+    "prompt": "macro close-up of a laptop keyboard with a single hand hovering above the send key, inbox interface glow reflected on the desk surface below, shallow depth of field, cool blue screen light, no text no logos no watermarks",
+    "aspect": "3:2",
+    "width": 1200,
+    "height": 800,
+    "section": "services",
+    "path": "public/images/service-email-outreach.png"
+  }
+]
