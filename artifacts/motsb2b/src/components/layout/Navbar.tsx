@@ -34,13 +34,15 @@ export function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 bg-[var(--color-accent)] rounded flex items-center justify-center font-display font-bold text-white text-lg">
-              M
+          <Link href="/" className="flex items-center group">
+            <div className="h-10 w-auto flex items-center">
+              <img
+                src="/logo.png"
+                alt="MOTSB2B"
+                className="h-10 w-auto object-contain block"
+                style={{ maxWidth: '160px' }}
+              />
             </div>
-            <span className="font-display font-bold text-xl tracking-tight text-white group-hover:text-[var(--color-accent)] transition-colors">
-              MOTSB2B
-            </span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-8">
@@ -84,9 +86,14 @@ export function Navbar() {
         } lg:hidden flex flex-col`}
       >
         <div className="flex items-center justify-between p-6 border-b border-[var(--color-border)]">
-          <span className="font-display font-bold text-xl tracking-tight text-white">
-            MOTSB2B
-          </span>
+          <div className="h-9 w-auto flex items-center">
+            <img
+              src="/logo.png"
+              alt="MOTSB2B"
+              className="h-9 w-auto object-contain block"
+              style={{ maxWidth: '140px' }}
+            />
+          </div>
           <button 
             onClick={() => setMobileMenuOpen(false)}
             className="text-[var(--color-muted)] hover:text-white p-2"

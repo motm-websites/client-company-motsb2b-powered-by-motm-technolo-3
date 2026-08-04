@@ -9,13 +9,15 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 mb-6 group inline-flex">
-              <div className="w-8 h-8 bg-[var(--color-accent)] rounded flex items-center justify-center font-display font-bold text-white text-lg">
-                M
+            <Link href="/" className="inline-flex mb-6">
+              <div className="h-10 w-auto flex items-center">
+                <img
+                  src="/logo.png"
+                  alt="MOTSB2B"
+                  className="h-10 w-auto object-contain block"
+                  style={{ maxWidth: '160px' }}
+                />
               </div>
-              <span className="font-display font-bold text-2xl tracking-tight text-white group-hover:text-[var(--color-accent)] transition-colors">
-                MOTSB2B
-              </span>
             </Link>
             <p className="text-[var(--color-muted)] mb-6 max-w-sm">
               India's search-first B2B pipeline engine for complex industrial, engineering, and manufacturing companies.
